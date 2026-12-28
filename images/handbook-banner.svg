@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="AI Agent Handbook">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b36"/><stop offset="1" stop-color="#193b52"/></linearGradient>
+  <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a5b4fc" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="960" height="240" rx="18" fill="url(#bg)"/>
+<rect width="960" height="240" rx="18" fill="url(#grid)"/>
+<path d="M42 52h32" stroke="#67e8f9" stroke-width="4" stroke-linecap="round"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="42" y="89" fill="#9cecf9" font-size="17" letter-spacing="3">FIELD GUIDE</text>
+<text x="40" y="143" fill="#f8fafc" font-size="42" font-weight="700">AI Agent Handbook</text>
+<text x="42" y="183" fill="#cbd5e1" font-size="20">协作方法 · 成本管理 · 核心原理</text>
+</g>
+<g transform="translate(760 120)" fill="none" stroke="url(#accent)" stroke-width="2.5">
+<path d="M0-68 64-34 64 34 0 68 -64 34 -64-34Z M0-68V68 M-64-34 64 34 M64-34 -64 34"/>
+<path d="M0-38 36-19 36 19 0 38 -36 19 -36-19Z" fill="#193b52"/>
+<path d="M-17-8 -25 0 -17 8 M17-8 25 0 17 8 M6-13 -6 13" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#67e8f9" stroke="none"><circle cy="-68" r="5"/><circle cx="64" cy="-34" r="5"/><circle cx="64" cy="34" r="5"/><circle cy="68" r="5"/><circle cx="-64" cy="34" r="5"/><circle cx="-64" cy="-34" r="5"/></g>
+</g>
+</svg>
