@@ -1,8 +1,5 @@
 # 如何使用 Agent：协作方法、成本与原理
 
-> **拾人牙慧｜观点来源**  
-> 这份笔记主要取材于 Lauren Tan（Poteto，[@poteto](https://x.com/poteto)）与 Thariq Shihipar（[@trq212](https://x.com/trq212)）在 [xQc 的 Vibe Coding 直播](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=8690s)（2026-12-14 发布的录像，连麦章节 2:24:50 起）中的建议，并参考 Anthropic、OpenAI、Simon Willison、Superpowers 等工程实践。原直播建议依据用户的 18 条摘要归纳，不是逐字引语；后续补充与个人实践另作区分。感谢原作者。
-
 ## 核心观点
 
 > 善用 Agent 的关键在于清晰的需求、准确的上下文、短周期反馈和可靠的结果验证。
@@ -28,6 +25,9 @@
   - [5. API 计费、订阅额度与实际任务成本](#section-770)
   - [6. 推理性能与工程评估指标](#section-895)
   - [7. 技术参考资料](#section-916)
+
+> **拾人牙慧｜观点来源**  
+> 这份笔记主要取材于 Lauren Tan（Poteto，[@poteto](https://x.com/poteto)）与 Thariq Shihipar（[@trq212](https://x.com/trq212)）在 [xQc 的 Vibe Coding 直播](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=8690s)（2026-12-14 发布的录像，连麦章节 2:24:50 起）中的建议，并参考 Anthropic、OpenAI、Simon Willison、Superpowers 等工程实践。原直播建议依据用户的 18 条摘要归纳，不是逐字引语；后续补充与个人实践另作区分。感谢原作者。
 
 <a id="part-1"></a>
 ## 第一部分：AI 协作与 Agent 实操指南
