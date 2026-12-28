@@ -16,6 +16,8 @@
 
 </div>
 
+This handbook is AI-assisted in its generation and organization. It combines personal experience, ideas learned from others and AI-generated material. It draws on the [xQc conversation with Lauren Tan and Thariq Shihipar](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=8690s) and engineering practices from Anthropic, OpenAI, Simon Willison and the open-source community.
+
 ## Key takeaways
 
 > Effective agent work starts with clear requirements, relevant context, short feedback cycles and verifiable results.
@@ -42,8 +44,6 @@
   - [6. Inference performance](#performance)
   - [7. Technical references](#references)
 
-The collaboration advice below draws on the author's summary of the [xQc conversation with Lauren Tan and Thariq Shihipar](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=8690s), alongside engineering practices and personal experience. Attributions identify summarized advice, not verbatim quotations. The technical diagrams are original simplified illustrations.
-
 <a id="part-1"></a>
 ## Part I — Working with AI agents
 
@@ -68,7 +68,7 @@ Model names and reasoning recommendations reflect personal experience. Availabil
 <a id="collaboration-practices"></a>
 ### 2. 56 practices for AI collaboration
 
-The original 18 suggestions are organized and expanded across seven areas. The additional practices draw on engineering experience and community resources.
+The practices are organized across seven areas, drawing on personal experience, engineering resources and AI-assisted synthesis.
 
 | Area | Guiding question |
 | --- | --- |
@@ -84,13 +84,13 @@ The original 18 suggestions are organized and expanded across seven areas. The a
 
 Define goals, examples, boundaries and acceptance criteria before execution. Check the task description when results disappoint.
 
-1. **Learn the vocabulary.** Ask for domain terms and examples before attempting fine control. Precise terminology guides implementation. *Lauren Tan, summarized*
-2. **Check whether people understand the same task.** If different readers infer different goals, the model may also misunderstand. *Thariq, summarized*
-3. **Turn informal ideas into a specification.** Describe the idea freely, then ask the model to organize requirements, ambiguities and constraints for review. *Lauren Tan, summarized*
-4. **Provide references.** Share images, sites, code or papers and ask the model to identify actionable features. *Lauren Tan, summarized*
-5. **Increase information density.** Supply concrete background, constraints and judgment instead of generic instructions. *Thariq, summarized*
-6. **Define acceptance criteria.** For performance work, specify metrics, test conditions, protected modules and resource limits. *Additional practice*
-7. **Separate requirements from preferences.** Mark mandatory conditions and leave routine implementation choices open. *Additional practice*
+1. **Learn the vocabulary.** Ask for domain terms and examples before attempting fine control. Precise terminology guides implementation.
+2. **Check whether people understand the same task.** If different readers infer different goals, the model may also misunderstand.
+3. **Turn informal ideas into a specification.** Describe the idea freely, then ask the model to organize requirements, ambiguities and constraints for review.
+4. **Provide references.** Share images, sites, code or papers and ask the model to identify actionable features.
+5. **Increase information density.** Supply concrete background, constraints and judgment instead of generic instructions.
+6. **Define acceptance criteria.** For performance work, specify metrics, test conditions, protected modules and resource limits.
+7. **Separate requirements from preferences.** Mark mandatory conditions and leave routine implementation choices open.
 
 The [Anthropic context engineering article](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) also discusses the balance between excessive prescription and vague goals.
 
@@ -98,8 +98,8 @@ The [Anthropic context engineering article](https://www.anthropic.com/engineerin
 
 Keep project knowledge durable and load only what the current task needs. Use AGENTS.md as an entry point and prepare a handoff when the conversation becomes cluttered.
 
-8. **Maintain a project knowledge base.** Keep background, decisions and progress in a project bible so new sessions can resume. *Thariq, summarized*
-9. **Give the agent a map.** A short entry file can point to detailed documents. [OpenAI's harness engineering account](https://openai.com/index/harness-engineering/) discusses this approach. *Additional practice*
+8. **Maintain a project knowledge base.** Keep background, decisions and progress in a project bible so new sessions can resume.
+9. **Give the agent a map.** A short entry file can point to detailed documents. [OpenAI's harness engineering account](https://openai.com/index/harness-engineering/) discusses this approach.
 
 ~~~text
 Project/
@@ -114,32 +114,32 @@ Project/
 └── tests/             # Executable checks
 ~~~
 
-10. **Load context on demand.** Read source, design documents and history relevant to the task. *Additional practice*
-11. **Start a clean session when needed.** After failed attempts and direction changes, record confirmed facts and progress before continuing. *Additional practice*
-12. **Separate facts from hypotheses.** Identify source-backed facts, inferences and claims requiring experiments. *Additional practice*
+10. **Load context on demand.** Read source, design documents and history relevant to the task.
+11. **Start a clean session when needed.** After failed attempts and direction changes, record confirmed facts and progress before continuing.
+12. **Separate facts from hypotheses.** Identify source-backed facts, inferences and claims requiring experiments.
 
 #### Agent workflow
 
 Confirm the direction, then build the smallest useful prototype. Parallelize independent work and sequence tightly dependent tasks.
 
-13. **Plan before executing.** Establish goals, technical approach, scope and acceptance for complex work. *Lauren Tan, summarized*
-14. **Validate the core experience first.** Test the riskiest feature before polishing peripheral features or documentation. *Lauren Tan, summarized*
-15. **Compare inexpensive prototypes.** Generate genuinely different rough options when the direction is uncertain. *Lauren Tan, summarized*
-16. **Parallelize independent tasks.** Research, separate modules, tests and reviews can run independently. Shared intermediate state increases coordination costs. *Lauren Tan and Thariq, summarized*
-17. **Split work into verifiable stages.** Check each deliverable before advancing. *Additional practice*
-18. **Record handoffs.** List completed work, changed files, validation results, open issues and next steps. [Anthropic's long-running agent research](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) describes incremental execution and progress records. *Additional practice*
-19. **Improve the working environment.** Fix missing dependencies, permissions, toolchains and tests when the agent cannot run the project. *Additional practice*
-20. **Separate implementation and verification.** An independent review can challenge assumptions made by the implementer. *Additional practice*
+13. **Plan before executing.** Establish goals, technical approach, scope and acceptance for complex work.
+14. **Validate the core experience first.** Test the riskiest feature before polishing peripheral features or documentation.
+15. **Compare inexpensive prototypes.** Generate genuinely different rough options when the direction is uncertain.
+16. **Parallelize independent tasks.** Research, separate modules, tests and reviews can run independently. Shared intermediate state increases coordination costs.
+17. **Split work into verifiable stages.** Check each deliverable before advancing.
+18. **Record handoffs.** List completed work, changed files, validation results, open issues and next steps. [Anthropic's long-running agent research](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) describes incremental execution and progress records.
+19. **Improve the working environment.** Fix missing dependencies, permissions, toolchains and tests when the agent cannot run the project.
+20. **Separate implementation and verification.** An independent review can challenge assumptions made by the implementer.
 
 #### Feedback loops
 
 Use actual execution and feedback to guide revisions.
 
-21. **Inspect intermediate work.** Request demonstrations and experiment results at important milestones. *Lauren Tan, summarized*
-22. **Expose adjustable parameters.** Sliders, configuration files or panels can shorten the cycle between adjustments and results. *Lauren Tan, summarized*
-23. **Share screenshots and recordings.** Show visual or interaction problems directly. *Thariq, summarized*
-24. **Provide runtime evidence.** Include logs, reproduction steps, environment and expected behavior. *Additional practice*
-25. **Enable self-verification.** Provide compilers, tests, browsers and profiling tools within the permitted scope. *Additional practice*
+21. **Inspect intermediate work.** Request demonstrations and experiment results at important milestones.
+22. **Expose adjustable parameters.** Sliders, configuration files or panels can shorten the cycle between adjustments and results.
+23. **Share screenshots and recordings.** Show visual or interaction problems directly.
+24. **Provide runtime evidence.** Include logs, reproduction steps, environment and expected behavior.
+25. **Enable self-verification.** Provide compilers, tests, browsers and profiling tools within the permitted scope.
 
 The loop is goals → implementation → execution and testing → diagnosis → revision or acceptance.
 
@@ -151,32 +151,32 @@ The loop is goals → implementation → execution and testing → diagnosis →
 
 Repair the immediate issue and capture lessons that will help future work.
 
-26. **Turn recurring mistakes into rules.** Record broadly useful corrections in skills, project instructions or checklists. *Lauren Tan, summarized*
-27. **Extract templates from successes.** Capture inputs, process, output structure and verification. *Additional practice*
-28. **Make important rules executable.** Use automated checks, unit tests, static analysis and architectural constraints. *Additional practice*
-29. **Keep documentation current.** Update rules after important changes and remove obsolete guidance. *Additional practice*
-30. **Build useful skills.** Derive them from repeated work rather than collecting plugins indiscriminately. *Lauren Tan, summarized*
+26. **Turn recurring mistakes into rules.** Record broadly useful corrections in skills, project instructions or checklists.
+27. **Extract templates from successes.** Capture inputs, process, output structure and verification.
+28. **Make important rules executable.** Use automated checks, unit tests, static analysis and architectural constraints.
+29. **Keep documentation current.** Update rules after important changes and remove obsolete guidance.
+30. **Build useful skills.** Derive them from repeated work rather than collecting plugins indiscriminately.
 
 #### Evaluation
 
 An agent's completion claim is a report. Verify it with execution, data and human review.
 
-31. **Verify completion.** Run code, check formulas and citations, and inspect experimental data. *Additional practice*
-32. **Define tests first.** Establish expected results before implementation to avoid adapting acceptance criteria to the solution. *Additional practice*
-33. **Measure against a baseline.** Compare performance, accuracy and resource use under the same conditions. *Additional practice*
-34. **Seek counterexamples.** Examine boundaries, exceptions, races and failure modes. *Additional practice*
-35. **Set budgets and stopping conditions.** Limit time, cost and attempts to avoid unproductive loops. *Additional practice*
+31. **Verify completion.** Run code, check formulas and citations, and inspect experimental data.
+32. **Define tests first.** Establish expected results before implementation to avoid adapting acceptance criteria to the solution.
+33. **Measure against a baseline.** Compare performance, accuracy and resource use under the same conditions.
+34. **Seek counterexamples.** Examine boundaries, exceptions, races and failure modes.
+35. **Set budgets and stopping conditions.** Limit time, cost and attempts to avoid unproductive loops.
 
 #### Human judgment
 
 Delegate execution while retaining responsibility for goals and acceptance. Develop technical understanding, taste and root-cause analysis.
 
-36. **Learn model boundaries.** Use real tasks to identify strengths, weaknesses and the need for tools or expertise. *Thariq, summarized*
-37. **Revisit old assumptions.** Model capabilities change; cheaply retest tasks that once failed. *Thariq, summarized*
-38. **Expect quality standards to rise.** As generation becomes cheaper, merely producing a deliverable offers less differentiation. *Lauren Tan, summarized*
-39. **Develop taste and judgment.** Select worthwhile ideas and recognize details that affect quality. *Lauren Tan, summarized*
-40. **Keep technical training.** Build mental models, understand causality and locate root causes. *Thariq, summarized*
-41. **Continue thinking while learning.** Ask for design rationale, mechanisms and verification methods. Completing a task with AI and understanding it are separate abilities. *Additional practice*
+36. **Learn model boundaries.** Use real tasks to identify strengths, weaknesses and the need for tools or expertise.
+37. **Revisit old assumptions.** Model capabilities change; cheaply retest tasks that once failed.
+38. **Expect quality standards to rise.** As generation becomes cheaper, merely producing a deliverable offers less differentiation.
+39. **Develop taste and judgment.** Select worthwhile ideas and recognize details that affect quality.
+40. **Keep technical training.** Build mental models, understand causality and locate root causes.
+41. **Continue thinking while learning.** Ask for design rationale, mechanisms and verification methods. Completing a task with AI and understanding it are separate abilities.
 
 #### Further engineering practices
 
@@ -209,7 +209,7 @@ Delegate execution while retaining responsibility for goals and acceptance. Deve
 - [Simon Willison](https://simonwillison.net/), [Superpowers](https://github.com/obra/superpowers)
 - [AGENTS.md](https://agents.md/) and [Awesome Context Engineering](https://github.com/yzfly/awesome-context-engineering)
 
-The livestream attributions are based on the author's summary and have not been checked line by line against the recording. Practices 51–56 are personal additions. Community practices do not represent verbatim statements by the named authors.
+
 
 <a id="model-selection"></a>
 ### 3. Model selection and reasoning budgets
@@ -226,7 +226,7 @@ In the author's experience, Terra and even Luna can handle routine frontend, bac
 | Cross-module development and analysis | Start with a regular model; consider Sol or a higher reasoning setting if needed. |
 | Difficult bugs, complex algorithms and high-risk architecture decisions | Consider a stronger model such as Astra and independent verification. |
 
-These are personal observations, not official rankings or prices. Model names, settings and availability depend on the product.
+These suggestions draw on personal workflow experience.
 
 #### 3.2 Improve prompts before upgrading
 
@@ -608,7 +608,7 @@ $$
 C=\frac{20000\times0.30+80000\times0.03+20000\times1.20}{10^6}=0.0324\ \mathrm{USD}.
 $$
 
-The all-uncached example costs $0.054. These figures illustrate the calculation and are not model quotations.
+At the example rates, the all-uncached request costs $0.054.
 
 #### 5.4 Why agents consume tokens quickly
 
@@ -678,4 +678,3 @@ This assumes TPOT excludes the first token. Agent latency also includes multiple
 - [OpenAI Help — Shared ChatGPT and Codex usage](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)
 - [OpenAI Help — Codex with a ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan)
 
-The diagrams simplify the mechanisms for educational purposes and do not describe the complete internals of a particular proprietary model.
