@@ -6,20 +6,23 @@
 
 <p>从日常协作到模型底层机制，系统整理 AI Agent 的使用方法与实践经验。</p>
 
+<p><a href="README.en.md">English</a> · 简体中文</p>
+
 <p>
-<a href="#-核心观点"><img src="https://img.shields.io/badge/核心观点-5%20条-0f766e?style=flat-square" alt="核心观点"></a>
-<a href="#-目录"><img src="https://img.shields.io/badge/章节-11%20章-2563eb?style=flat-square" alt="章节"></a>
-<a href="#part-1"><img src="https://img.shields.io/badge/AI%20协作-实操指南-7c3aed?style=flat-square" alt="实操指南"></a>
-<a href="#part-2"><img src="https://img.shields.io/badge/核心技术-原理扫盲-475569?style=flat-square" alt="核心技术"></a>
+<a href="https://github.com/Bonestan/AI-Agent-Handbook/actions/workflows/ci.yml"><img src="https://github.com/Bonestan/AI-Agent-Handbook/actions/workflows/ci.yml/badge.svg" alt="Documentation checks"></a>
+<img src="https://img.shields.io/badge/Type-Handbook-blue?style=flat-square" alt="Handbook">
+<img src="https://img.shields.io/badge/Language-Chinese%20%7C%20English-red?style=flat-square" alt="Chinese and English">
+<img src="https://img.shields.io/badge/Topic-AI%20Agent-purple?style=flat-square" alt="AI Agent">
+<img src="https://img.shields.io/badge/Format-Markdown-green?style=flat-square" alt="Markdown">
 </p>
 
 <table>
 <tr>
-<td align="center"><b>🎯 需求表达</b><br><sub>目标与验收</sub></td>
-<td align="center"><b>📚 上下文</b><br><sub>知识与记忆</sub></td>
-<td align="center"><b>🔄 工作流</b><br><sub>执行与反馈</sub></td>
-<td align="center"><b>✅ 结果评估</b><br><sub>测试与验证</sub></td>
-<td align="center"><b>⚙️ 模型成本</b><br><sub>预算与原理</sub></td>
+<td align="center"><b>需求表达</b><br><sub>目标与验收</sub></td>
+<td align="center"><b>上下文</b><br><sub>知识与记忆</sub></td>
+<td align="center"><b>工作流</b><br><sub>执行与反馈</sub></td>
+<td align="center"><b>结果评估</b><br><sub>测试与验证</sub></td>
+<td align="center"><b>模型成本</b><br><sub>预算与原理</sub></td>
 </tr>
 </table>
 
@@ -27,24 +30,24 @@
 
 ---
 
-## 💡 核心观点
+## 核心观点
 
 > 善用 Agent 的关键在于清晰的需求、准确的上下文、短周期反馈和可靠的结果验证。
 
-- **🎯 先明确需求**：给出目标、参考案例、修改边界和验收标准。
-- **⚙️ 按需选择模型**：从足够胜任任务的配置开始，遇到实际瓶颈再升级。
-- **🔄 缩短反馈周期**：先做小样，通过测试、截图和日志快速纠偏。
-- **📚 沉淀项目知识**：将规则、决策和进度保存在文档中，按需加载上下文。
-- **✅ 用证据验收**：运行代码、核查引用、验证结果，保留人的最终判断。
+- **先明确需求**：给出目标、参考案例、修改边界和验收标准。
+- **按需选择模型**：从足够胜任任务的配置开始，遇到实际瓶颈再升级。
+- **缩短反馈周期**：先做小样，通过测试、截图和日志快速纠偏。
+- **沉淀项目知识**：将规则、决策和进度保存在文档中，按需加载上下文。
+- **用证据验收**：运行代码、核查引用、验证结果，保留人的最终判断。
 
-## 🧭 目录
+## 目录
 
-- [🛠️ 第一部分：AI 协作与 Agent 实操指南](#part-1)
+- [第一部分：AI 协作与 Agent 实操指南](#part-1)
   - [1. 核心指导原则](#section-9)
   - [2. 56 条 AI 协作技巧](#section-33)
   - [3. 模型选择与推理预算](#section-333)
   - [4. Agent 成本管理与项目实践](#section-365)
-- [🔬 第二部分：大模型与 Agent 核心技术扫盲](#part-2)
+- [第二部分：大模型与 Agent 核心技术扫盲](#part-2)
   - [1. 给你一个大模型 API，如何做成最小 Agent？](#section-474)
   - [2. 大模型是如何生成回答的？](#section-579)
   - [3. 上下文、缓存命中与记忆](#section-677)
