@@ -7,7 +7,6 @@
 [简体中文](README.md) · English
 
 <p>
-<a href="https://github.com/Bonestan/AI-Agent-Handbook/actions/workflows/ci.yml"><img src="https://github.com/Bonestan/AI-Agent-Handbook/actions/workflows/ci.yml/badge.svg" alt="Documentation checks"></a>
 <img src="https://img.shields.io/badge/Type-Handbook-blue?style=flat-square" alt="Handbook">
 <img src="https://img.shields.io/badge/Language-Chinese%20%7C%20English-red?style=flat-square" alt="Chinese and English">
 <img src="https://img.shields.io/badge/Topic-AI%20Agent-purple?style=flat-square" alt="AI Agent">
