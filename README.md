@@ -1,6 +1,31 @@
-# 如何使用 Agent：协作方法、成本与原理
+<div align="center">
 
-![Agent 手册横幅](images/handbook-banner.svg)
+<h1>AI Agent Handbook</h1>
+
+<h3>如何使用 Agent：协作方法、成本与原理</h3>
+
+<p>从日常协作到模型底层机制，系统整理 AI Agent 的使用方法与实践经验。</p>
+
+<p>
+<a href="#-核心观点"><img src="https://img.shields.io/badge/核心观点-5%20条-0f766e?style=flat-square" alt="核心观点"></a>
+<a href="#-目录"><img src="https://img.shields.io/badge/章节-11%20章-2563eb?style=flat-square" alt="章节"></a>
+<a href="#part-1"><img src="https://img.shields.io/badge/AI%20协作-实操指南-7c3aed?style=flat-square" alt="实操指南"></a>
+<a href="#part-2"><img src="https://img.shields.io/badge/核心技术-原理扫盲-475569?style=flat-square" alt="核心技术"></a>
+</p>
+
+<table>
+<tr>
+<td align="center"><b>🎯 需求表达</b><br><sub>目标与验收</sub></td>
+<td align="center"><b>📚 上下文</b><br><sub>知识与记忆</sub></td>
+<td align="center"><b>🔄 工作流</b><br><sub>执行与反馈</sub></td>
+<td align="center"><b>✅ 结果评估</b><br><sub>测试与验证</sub></td>
+<td align="center"><b>⚙️ 模型成本</b><br><sub>预算与原理</sub></td>
+</tr>
+</table>
+
+</div>
+
+---
 
 ## 💡 核心观点
 
