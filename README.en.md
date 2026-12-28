@@ -677,4 +677,3 @@ This assumes TPOT excludes the first token. Agent latency also includes multiple
 - [OpenAI API — Pricing](https://developers.openai.com/api/docs/pricing)
 - [OpenAI Help — Shared ChatGPT and Codex usage](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)
 - [OpenAI Help — Codex with a ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan)
-
